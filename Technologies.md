@@ -1,5 +1,0 @@
-- AWS Technologies
-  - Lambda
-  - API Gateway
-  - DynamoDB
-  - Cognito
